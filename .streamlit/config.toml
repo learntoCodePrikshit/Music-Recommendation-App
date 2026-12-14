@@ -8,4 +8,3 @@ font = "sans serif"
 
 [server]
 enableWebsocketCompression = false
-port = 8502
