@@ -1,0 +1,29 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
+*.backup.csv
+*.partial.csv
+*.original_backup.csv
+
+# Unnecessary datasets
+spotify_millsongdata.csv
+
+# Local operating system files
+.DS_Store
+Thumbs.db

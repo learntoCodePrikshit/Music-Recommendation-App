@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#8B5CF6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3E8FF"
+textColor = "#334155"
+font = "sans serif"
+
+[server]
+enableWebsocketCompression = false
+port = 8502
